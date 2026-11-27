@@ -1,0 +1,148 @@
+[
+  {
+    "start": 5488,
+    "end": 5504,
+    "instructions": [
+      "ori.b\t#$0,d0",
+      "ori.b\t#$0,d0",
+      "ori.b\t#$0,d0",
+      "ori.b\t#$0,d0"
+    ]
+  },
+  {
+    "start": 16412,
+    "end": 16424,
+    "instructions": [
+      "move.l\t$10(a0,d7.w),d0",
+      "addq.w\t#8,$60(a0,d4.w)",
+      "moveq\t#$71,d0",
+      "moveq\t#$0,d1"
+    ]
+  },
+  {
+    "start": 36382,
+    "end": 36398,
+    "instructions": [
+      "btst\t#$1820,(a0)",
+      "btst\t#$1820,(a0)",
+      "btst\t#$1820,(a0)",
+      "btst\t#$1820,(a0)"
+    ]
+  },
+  {
+    "start": 36738,
+    "end": 36754,
+    "instructions": [
+      "btst\t#$1820,(a0)",
+      "btst\t#$1820,(a0)",
+      "btst\t#$1820,(a0)",
+      "btst\t#$1820,(a0)"
+    ]
+  },
+  {
+    "start": 46262,
+    "end": 46270,
+    "instructions": [
+      "btst\td0,d2",
+      "btst\td1,d5",
+      "btst\td2,d6",
+      "btst\td3,d0"
+    ]
+  },
+  {
+    "start": 50112,
+    "end": 50128,
+    "instructions": [
+      "movep.w\t$D0E(a6),d6",
+      "movep.w\t$D0E(a6),d6",
+      "movep.w\t$D0D(a6),d6",
+      "movep.w\t-$100(a5),d6"
+    ]
+  },
+  {
+    "start": 109080,
+    "end": 109096,
+    "instructions": [
+      "btst\t#$1820,(a0)",
+      "btst\t#$1820,(a0)",
+      "btst\t#$1820,(a0)",
+      "btst\t#$1820,(a0)"
+    ]
+  },
+  {
+    "start": 109436,
+    "end": 109452,
+    "instructions": [
+      "btst\t#$1820,(a0)",
+      "btst\t#$1820,(a0)",
+      "btst\t#$1820,(a0)",
+      "btst\t#$1820,(a0)"
+    ]
+  },
+  {
+    "start": 137654,
+    "end": 137670,
+    "instructions": [
+      "sub.l\td0,(a1)",
+      "sub.l\t(a0),d0",
+      "sub.l\t(a0),d0",
+      "sub.l\t(a0),d0",
+      "sub.l\t(a2),d1",
+      "sub.l\t(a2),d1",
+      "sub.l\t(a2),d1",
+      "sub.l\td0,(a1)"
+    ]
+  },
+  {
+    "start": 158698,
+    "end": 158714,
+    "instructions": [
+      "sub.l\td0,(a1)",
+      "sub.l\t(a0),d0",
+      "sub.l\t(a0),d0",
+      "sub.l\t(a0),d0",
+      "sub.l\t(a2),d1",
+      "sub.l\t(a2),d1",
+      "sub.l\t(a2),d1",
+      "sub.l\td0,(a1)"
+    ]
+  },
+  {
+    "start": 164444,
+    "end": 164460,
+    "instructions": [
+      "btst\td0,d0",
+      "ori.b\t#$C0,d0",
+      "ori.w\t#$80,d0",
+      "ori.l\t#$4000C0,d0"
+    ]
+  },
+  {
+    "start": 165292,
+    "end": 165308,
+    "instructions": [
+      "bchg\td0,d0",
+      "ori.b\t#$F0,d0",
+      "ori.w\t#$A0,(a0)",
+      "ori.l\t#$5000F0,-(a0)"
+    ]
+  },
+  {
+    "start": 213474,
+    "end": 213498,
+    "instructions": [
+      "addq.w\t#7,(a6)+",
+      "addq.w\t#7,(a7)+",
+      "subq.w\t#7,(a7)+",
+      "subq.w\t#7,-(a0)",
+      "bra.s\t$3424C",
+      "bra.s\t$3424E",
+      "bsr.s\t$34251",
+      "bsr.s\t$34253",
+      "addq.w\t#6,(a4)+",
+      "addq.w\t#6,(a4)+",
+      "subq.w\t#6,(a5)+",
+      "subq.w\t#6,(a5)+"
+    ]
+  }
+]

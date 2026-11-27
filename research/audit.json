@@ -1,0 +1,19 @@
+{
+  "coverage_bytes": {
+    "table": 876,
+    "data": 74334,
+    "code": 179496,
+    "asset": 429919,
+    "fill": 363951
+  },
+  "all_rom_bytes_covered_once": true,
+  "asset_slices_verified": 439,
+  "m68k_instruction_count": 48221,
+  "z80_instruction_count": 1966,
+  "byte_identical_full_build": true,
+  "byte_identical_z80_build": true,
+  "unresolved_control_reference_count": 197,
+  "unique_unresolved_control_targets": 19,
+  "sound_tail_c7182_matches_retail": true,
+  "runtime_tested": false
+}
