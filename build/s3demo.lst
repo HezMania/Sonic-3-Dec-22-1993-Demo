@@ -1,4 +1,4 @@
- AS V1.42 Beta [Bld 151] - Source File s3demo.asm - Page 1 - 11/26/2026 19:58:4
+ AS V1.42 Beta [Bld 151] - Source File s3demo.asm - Page 1 - 11/26/2026 20:17:16
 
 
        1/       0 :                     ; Sonic 3 Dec 22, 1993 demo — byte-preserving split disassembly
@@ -136166,7 +136166,7 @@
       51/  100000 :                       fatal "ROM size must remain 1 MiB"
       52/  100000 : [50]                 endif
       53/  100000 :                      END
- AS V1.42 Beta [Bld 151] - Source File s3demo.asm - Page 2 - 11/26/2026 19:58:4
+ AS V1.42 Beta [Bld 151] - Source File s3demo.asm - Page 2 - 11/26/2026 20:17:16
 
 
   Symbol Table (* = unused):
@@ -141123,7 +141123,7 @@
  TEST_RING_COLLISIONS_ATTRACTRING :                                    F440 C |
  TEST_RING_COLLISIONS_NEXTRING :                                       F3DA C |
  TEST_RING_COLLISIONS_NOATTRACTION :                                   F3B6 C |
-*TIME :                     19:58:4 - |  TIMEBONUS :                  2E4F0 C |
+*TIME :                    20:17:15 - |  TIMEBONUS :                  2E4F0 C |
  TIMER :                   FFFFFE22 - |  TIMER_P2 :                FFFFFED2 - |
  TIME_BONUS_COUNTDOWN :    FFFFF7D2 - |  TIME_OVER_FLAG :          FFFFFE1A - |
  TITLEANIM_FLIPBUFFER :        39A2 C |  TITLECARD_INDEX :            2DE06 C |
@@ -141705,7 +141705,7 @@
   10805 Symbols
    2976 unused symbols
 
- AS V1.42 Beta [Bld 151] - Source File s3demo.asm - Page 3 - 11/26/2026 19:58:4
+ AS V1.42 Beta [Bld 151] - Source File s3demo.asm - Page 3 - 11/26/2026 20:17:16
 
 
   Code Pages:
@@ -141715,7 +141715,7 @@ STANDARD (0 changed characters)
 
 1 code page
 
-0.94 seconds assembly time
+0.95 seconds assembly time
 
   66618 lines source file
       2 passes

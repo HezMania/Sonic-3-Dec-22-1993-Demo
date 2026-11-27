@@ -1,4 +1,4 @@
- AS V1.42 Beta [Bld 151] - Source File Sound/Z80_Driver.asm - Page 1 - 11/26/2026 19:58:4
+ AS V1.42 Beta [Bld 151] - Source File Sound/Z80_Driver.asm - Page 1 - 11/26/2026 20:17:15
 
 
        1/       0 :                     ; Sonic 3 demo Z80 driver. ROM 00E6000h; loaded at Z80 RAM 00000h.
@@ -2836,7 +2836,7 @@
     2451/    1B43 :                       fatal "Z80 driver size changed"
     2452/    1B43 : [2450]               endif
     2453/    1B43 :                      END
- AS V1.42 Beta [Bld 151] - Source File Sound/Z80_Driver.asm - Page 2 - 11/26/2026 19:58:4
+ AS V1.42 Beta [Bld 151] - Source File Sound/Z80_Driver.asm - Page 2 - 11/26/2026 20:17:15
 
 
   Symbol Table (* = unused):
@@ -2854,7 +2854,7 @@
 *MACEXP :                         7 - | *MOMCPU :                        80 - |
 *MOMCPUNAME :                   Z80 - | *NESTMAX :                      100 - |
 *PACKING :                        0 - | *PADDING :                        1 - |
-*RELAXED :                        0 - | *TIME :                     19:58:4 - |
+*RELAXED :                        0 - | *TIME :                    20:17:15 - |
 *TRUE :                           1 - | *VERSION :                     142F - |
  Z0004 :                          4 C |  Z0015 :                         15 C |
  Z0019 :                         19 C | *Z0020 :                         20 C |
@@ -2998,7 +2998,7 @@
     303 Symbols
      72 unused symbols
 
- AS V1.42 Beta [Bld 151] - Source File Sound/Z80_Driver.asm - Page 3 - 11/26/2026 19:58:4
+ AS V1.42 Beta [Bld 151] - Source File Sound/Z80_Driver.asm - Page 3 - 11/26/2026 20:17:15
 
 
   Code Pages:

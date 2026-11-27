@@ -182,3 +182,12 @@ KensSharp Nemesis was used locally to verify the demo selector-art stream.
 
 External release context, kept separate from byte-level findings:
 https://hiddenpalace.org/News/A_Blue_Sphere_Thanksgiving
+
+## Reference-material cleanup
+
+The copied retail project and generated retail builds/listings have been removed
+from this demo folder, together with their temporary comparison files and the
+one-time scripts that required them. The report and comparison CSV/JSON results
+are historical evidence of the completed analysis. Demo source, genuine assets
+extracted from this demo, and required build dependencies remain. The original
+sibling Sonic 3k project was not changed.
